@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- CSS -->
+    <!-- 1. Inline styling -->
+
+    <!-- 2. Internal styling -->
+    <!-- 3. External styling -->
+
+    <style>
+        /* Selectors */
+
+        /* 1. Asterisk selector (*) - It applies styling to any and every elemnt it can find. */
+
+        * {
+            /* color: red; */
+        }
+
+        /* 2. Dot selector (.) - This applies styling using class names. */
+
+        .title {
+            color: red;
+        }
+
+        /* 3. Hash selector (#) - This applies styling using ID names */
+
+        #subtitle {
+            color: blue;
+            font-size: 16px;
+            background: lightblue;
+            font-style: italic;
+            text-transform: uppercase;
+        }
+
+        /* CSS properties you can change */
+
+        /* 
+            color - any color at all, hexcodes
+            font-size - any number with px as the unit (e.g, 16px), any number with rem as the unit (e.g, 2rem)
+            background - any color at all, hexcodes
+            font-style - italic, underline
+            font-weight - light, normal, medium, bold, bolder
+            text-transform - lowercase, uppercase, capitalize
+            margin - any number with px as the unit (e.g, 16px)
+            padding - any number with px as the unit (e.g, 16px)
+            display - inline, block, flex, grid
+            position - static, relative, absolute, sticky
+            width - any number with px as the unit (e.g, 16px)
+            height - any number with px as the unit (e.g, 16px)
+        */
+
+        .box {
+            color: white;
+            background: purple;
+            padding: 40px;
+            width: 700px;
+            height: 200px;
+            font-weight: bold;
+        }
+    </style>
+
+    <h1 class="title">Hello world</h1>
+    <h2 id="subtitle">Hi there</h2>
+
+    <input />
+    <button id="subtitle">Login</button>
+
+    <div class="box">
+        box 1
+    </div>
+</body>
+</html>

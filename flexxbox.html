@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Page</title>
+</head>
+<body>
+    <style>
+        .flex {
+            display: flex;
+            gap: 10px;
+            justify-content: space-evenly; /* flex-start, center, flex-end.... space-between, space-around, space-evenly */
+            align-items: center; /* stretch, flex-start, flex-end, center */
+        }
+        .box {
+            background: purple;
+            color: white;
+            padding: 15px;
+        }
+
+        .long {
+            height: 50px;
+        }
+
+        .longer {
+            height: 240px
+        }
+
+        .flex-1 {
+            flex: 1;
+        }
+        .flex-2 {
+            flex: 2;
+        }
+    </style>
+    <h1>Flexbox Page</h1>
+
+    <div class="flex">
+       <div class="box flex-1">box</div>
+       <div class="box long">box</div>
+       <div class="box">box</div>
+       <div class="box long flex-1">box</div>
+       <div class="box longer flex-2">box</div>
+       <div class="box">box</div>
+    </div>
+
+
+</body>
+</html>
