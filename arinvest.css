@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* NAVBAR STYLING */
+/* when you set the box sizing of your page to border-box, the browser */
+nav {
+    background: #fff;
+    padding: 20px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* a box should have width of 300px and padding of 10px */
+.links {
+    display: flex;
+    gap: 25px;
+}
+.links a {
+    text-decoration: none;
+    color: gray;
+    transition: .5s;
+}
+
+.links a:hover {
+    color: orangered;
+}
+
+.btn-main {
+    background: orangered;
+    color: white;
+    border: none;
+    padding: 8px 15px; 
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* MAIN SECTION STYLING */
+.flex-images {
+    display: flex;
+    gap: 15px;
+    width: 100vw;
+    padding: 10px 25px;
+}
+.flex-images div {
+    flex: 1;
+}
+.flex-images img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 5px;
+    /* opacity: .5; */
+}
+.flex-images img.short {
+    width: 100%;
+    height: 220px;
+}
+.flex-images img.short.top {
+    object-position: top;
+}
+
+.content {
+    text-align: center;
+    margin-top: -125px;
+}
+
+h1.title {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+h1.title span {
+    color: orangered;
+    font-style: italic;
+}
+
+p.subtitle {
+    color: #333;
+    font-size: 16px;
+    width: 50%;
+    margin: 0 auto;
+}
+
+.btn-flex {
+    margin-top: 25px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.contact {
+    background: transparent;
+    color: black;
+    border: 1px solid #888;
+    padding: 8px 15px; 
+    border-radius: 6px;
+    cursor: pointer;
+}
